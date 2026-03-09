@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SSC Typing Practice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>SSC Typing Practice</h1>
+
+<p class="disclaimer">
+This website is created for practice and educational purposes only.
+It is not affiliated with any government organisation.
+</p>
+
+<div class="controls">
+<button onclick="loadPassage()">New Passage</button>
+<span id="timer">Practice Mode</span>
+</div>
+
+<div id="passage"></div>
+
+<textarea id="input" placeholder="Start typing here..."></textarea>
+
+<div class="results">
+<p>WPM: <span id="wpm">0</span></p>
+<p>Accuracy: <span id="accuracy">0%</span></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
